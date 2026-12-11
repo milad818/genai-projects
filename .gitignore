@@ -1,0 +1,35 @@
+# --- API Keys & Secrets ---
+.env
+.env.*
+!.env.example
+*credentials*.json
+*serviceaccount*.json
+secrets/
+
+# --- Local Vector Stores & Databases ---
+chroma_db/
+qdrant_storage/
+faiss_index/
+*.sqlite3
+*.db
+
+# --- Model Weights & Caches ---
+models/
+checkpoints/
+.cache/
+huggingface/
+*.safetensors
+*.gguf
+*.bin
+*.pt
+*.onnx
+
+# --- Notebooks & Experiment Logs ---
+.ipynb_checkpoints/
+mlruns/
+wandb/
+logs/
+
+
+# --- Others ---
+.aiignore
